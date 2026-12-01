@@ -7,28 +7,28 @@
 class App4Cli < Formula
   desc "Command-line interface for the App4 platform"
   homepage "https://app4.dev"
-  version "1.154.0"
+  version "1.154.1"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://s3.app4.studio/app4-studio/cli/app4-v1-154-0-darwin-arm64.gz"
-      sha256 "ba8aab82d40fbf376703e3833bcfce93cbc2469cd0a269a5b35c9b2b947a18be"
+      url "https://s3.app4.studio/app4-studio/cli/app4-v1-154-1-darwin-arm64.gz"
+      sha256 "e7a39b9d9718760c2866e893e97b2d5806f10572d812323475174da0b35a86fc"
     end
     on_intel do
-      url "https://s3.app4.studio/app4-studio/cli/app4-v1-154-0-darwin-amd64.gz"
-      sha256 "642ce6ace6aeb057745a39e476771db38c9febdcd10d37db9db54d3adc36a4ba"
+      url "https://s3.app4.studio/app4-studio/cli/app4-v1-154-1-darwin-amd64.gz"
+      sha256 "2731030538234a94cb0f361bfa931784a8b1c858577fe4308eb2e91256ff69a9"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://s3.app4.studio/app4-studio/cli/app4-v1-154-0-linux-arm64.gz"
-      sha256 "ce868c250030c031df91bb837b45fa1f9db045d0e5fc01e525f1b7f25f8d16f7"
+      url "https://s3.app4.studio/app4-studio/cli/app4-v1-154-1-linux-arm64.gz"
+      sha256 "eb0948e38327b09dda348ce5adbe3a1f4cc352c571eb99904bce6e3a1a88b3b8"
     end
     on_intel do
-      url "https://s3.app4.studio/app4-studio/cli/app4-v1-154-0-linux-amd64.gz"
-      sha256 "dffb6f954e65759d9027a046adbd641912bb5473ca39c07b8d8a35eeb5488df1"
+      url "https://s3.app4.studio/app4-studio/cli/app4-v1-154-1-linux-amd64.gz"
+      sha256 "0aaa00435e4903c51575619c27c289deb0fee9c670adf3907f6cc53b277046be"
     end
   end
 
