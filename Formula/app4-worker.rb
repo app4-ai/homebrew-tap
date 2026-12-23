@@ -1,20 +1,20 @@
 class App4Worker < Formula
   desc "App4 Studio worker: runs agent sessions on this machine"
   homepage "https://app4.dev"
-  version "0.2.94"
+  version "0.2.95"
   license "Apache-2.0"
   depends_on "app4-cli"
 
   on_macos do
     on_arm do
-      url "https://s3.app4.studio/app4-worker/worker-v-0.2.94/app4-worker-darwin-arm64.tar.gz"
-      sha256 "54806c62e6cf5c8c5d33dc91c5714a5df983757cce40284a4b22b8fb0ea417a9"
+      url "https://s3.app4.studio/app4-worker/worker-v-0.2.95/app4-worker-darwin-arm64.tar.gz"
+      sha256 "38aeb832f43f5290dfe68c6ab3b5e503cb0a3f10f78f634625a97282869fde0b"
     end
   end
   on_linux do
     on_intel do
-      url "https://s3.app4.studio/app4-worker/worker-v-0.2.94/app4-worker-linux-amd64.tar.gz"
-      sha256 "4d6554c4cf8ddc0df1904d5a748373f210bc0180e3e31e3d894b06d524058014"
+      url "https://s3.app4.studio/app4-worker/worker-v-0.2.95/app4-worker-linux-amd64.tar.gz"
+      sha256 "7cad65b028b590c82e47c133ecb49059644f8e3389901848a3dcb777385c308e"
     end
   end
 
